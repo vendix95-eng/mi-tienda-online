@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vendx Online Story</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="logo">
+      <img src="images/logo.png" alt="Vendx Online Story" height="50">
+      <!-- Logo textual opcional, descomentá si no quieres la imagen -->
+      <!-- <span class="site-name">Vendx Online Story</span> -->
+    </div>
+    <button class="menu-toggle" aria-label="Menú">
+      ☰
+    </button>
+    <nav class="main-nav">
+      <a href="#inicio">Inicio</a>
+      <a href="#productos">Productos</a>
+      <a href="#sobre">Sobre nosotros</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <div class="header-right">
+      <div class="carrito-icono">
+        🛒 <span id="contador">0</span>
+      </div>
+      <input type="search" placeholder="Buscar..." class="buscador">
+    </div>
+  </div>
+  <div class="promo-banner">
+    <p>🚚 Envío gratis en pedidos superiores a 50€ – ¡Oferta por tiempo limitado!</p>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-content">
+    <h2>Descubre lo último en tendencias</h2>
+    <p>Explora productos exclusivos y disfruta de ofertas increíbles hoy mismo</p>
+  </div>
+</section>
+
+<!-- PRODUCTOS -->
+<section id="productos">
+<h2 class="titulo">Nuestros Productos</h2>
+<div class="filtros">
+  <label for="filtro-categoria">Categoría:</label>
+  <select id="filtro-categoria">
+    <option>Todos</option>
+    <option>Electrónica</option>
+    <option>Hogar</option>
+    <option>Moda</option>
+  </select>
+</div>
+<div class="contenedor-productos">
+
+  <div class="producto" data-categoria="Electrónica">
+    <img src="images/producto1 .jpg" alt="Producto 1">
+    <h3>Producto 1</h3>
+    <p>50% de descuento</p>
+    <p class="precio">20€</p>
+    <button onclick="agregarProducto('Producto 1',20)">Comprar</button>
+  </div>
+
+  <div class="producto" data-categoria="Hogar">
+    <img src="images/producto2 .jpg" alt="Producto 2">
+    <h3>Producto 2</h3>
+    <p>Oferta 2x1</p>
+    <p class="precio">35€</p>
+    <button onclick="agregarProducto('Producto 2',35)">Comprar</button>
+  </div>
+
+  <div class="producto" data-categoria="Moda">
+    <img src="images/producto3 .jpg" alt="Producto 3">
+    <h3>Producto 3</h3>
+    <p>Envío gratis</p>
+    <p class="precio">50€</p>
+    <button onclick="agregarProducto('Producto 3',50)">Comprar</button>
+  </div>
+
+  <div class="producto" data-categoria="Electrónica">
+    <img src="images/producto1 .jpg" alt="Producto 4">
+    <h3>Producto 4</h3>
+    <p>Nuevo lanzamiento</p>
+    <p class="precio">30€</p>
+    <button onclick="agregarProducto('Producto 4',30)">Comprar</button>
+  </div>
+
+  <div class="producto" data-categoria="Hogar">
+    <img src="images/producto2 .jpg" alt="Producto 5">
+    <h3>Producto 5</h3>
+    <p>Descuento del 20%</p>
+    <p class="precio">40€</p>
+    <button onclick="agregarProducto('Producto 5',40)">Comprar</button>
+  </div>
+
+  <div class="producto" data-categoria="Moda">
+    <img src="images/producto3 .jpg" alt="Producto 6">
+    <h3>Producto 6</h3>
+    <p>Edición limitada</p>
+    <p class="precio">60€</p>
+    <button onclick="agregarProducto('Producto 6',60)">Comprar</button>
+  </div>
+
+  <div class="producto" data-categoria="Electrónica">
+    <img src="images/producto1 .jpg" alt="Producto 7">
+    <h3>Producto 7</h3>
+    <p>Alta calidad</p>
+    <p class="precio">45€</p>
+    <button onclick="agregarProducto('Producto 7',45)">Comprar</button>
+  </div>
+
+  <div class="producto" data-categoria="Hogar">
+    <img src="images/producto2 .jpg" alt="Producto 8">
+    <h3>Producto 8</h3>
+    <p>Envío exprés</p>
+    <p class="precio">55€</p>
+    <button onclick="agregarProducto('Producto 8',55)">Comprar</button>
+  </div>
+
+  <div class="producto" data-categoria="Moda">
+    <img src="images/producto3 .jpg" alt="Producto 9">
+    <h3>Producto 9</h3>
+    <p>Descuento especial</p>
+    <p class="precio">35€</p>
+    <button onclick="agregarProducto('Producto 9',35)">Comprar</button>
+  </div>
+
+  <div class="producto" data-categoria="Electrónica">
+    <img src="images/producto1 .jpg" alt="Producto 10">
+    <h3>Producto 10</h3>
+    <p>Novedad</p>
+    <p class="precio">50€</p>
+    <button onclick="agregarProducto('Producto 10',50)">Comprar</button>
+  </div>
+
+  <div class="producto" data-categoria="Hogar">
+    <img src="images/producto2 .jpg" alt="Producto 11">
+    <h3>Producto 11</h3>
+    <p>Popular</p>
+    <p class="precio">40€</p>
+    <button onclick="agregarProducto('Producto 11',40)">Comprar</button>
+  </div>
+
+  <div class="producto" data-categoria="Moda">
+    <img src="images/producto3 .jpg" alt="Producto 12">
+    <h3>Producto 12</h3>
+    <p>Exclusivo</p>
+    <p class="precio">70€</p>
+    <button onclick="agregarProducto('Producto 12',70)">Comprar</button>
+  </div>
+
+</div>
+</section>
+
+<!-- SOBRE MÍ -->
+<section id="sobre">
+<h2>Sobre nosotros</h2>
+<p>Somos Vendx Online Story, una tienda online dedicada a ofrecer productos de calidad a precios accesibles. Fundada en 2023, nos especializamos en artículos innovadores y sostenibles para el hogar, tecnología y estilo de vida. Nuestro compromiso es proporcionar una experiencia de compra excepcional con envío rápido, devoluciones sin complicaciones y atención al cliente 24/7. Creemos en la sostenibilidad y trabajamos con proveedores éticos para minimizar nuestro impacto ambiental.</p>
+<p>Únete a nuestra comunidad de clientes satisfechos y descubre productos que mejoran tu día a día.</p>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+<h2>Contacto</h2>
+<p>¿Tienes preguntas? ¡Contáctanos!</p>
+<p>Email: contacto@vendxstory.com</p>
+<p>Teléfono: +34 000 000 000</p>
+<p>Dirección: Calle Ficticia 123, Ciudad, País</p>
+<form action="#" method="post" style="max-width: 400px; margin: 20px auto; text-align: left;">
+  <label for="nombre">Nombre:</label><br>
+  <input type="text" id="nombre" name="nombre" required style="width: 100%; padding: 8px; margin: 5px 0;"><br>
+  <label for="email">Email:</label><br>
+  <input type="email" id="email" name="email" required style="width: 100%; padding: 8px; margin: 5px 0;"><br>
+  <label for="mensaje">Mensaje:</label><br>
+  <textarea id="mensaje" name="mensaje" required style="width: 100%; padding: 8px; margin: 5px 0; height: 100px;"></textarea><br>
+  <button type="submit" style="background: #ff6600; color: white; border: none; padding: 10px 20px; cursor: pointer;">Enviar</button>
+</form>
+</section>
+
+<!-- CARRITO -->
+<section class="carrito">
+<h2>Carrito de compra</h2>
+<ul id="lista-carrito"></ul>
+<p>Total: <span id="total">0</span> €</p>
+<button onclick="vaciarCarrito()">Vaciar carrito</button>
+</section>
+
+<script src="script.js"></script>
+<script>
+// Mobile menu toggle
+const toggle = document.querySelector('.menu-toggle');
+const nav = document.querySelector('.main-nav');
+toggle.addEventListener('click', () => {
+  nav.classList.toggle('open');
+});
+</script>
+</body>
+</html>
+
+<!-- FOOTER -->
+<footer style="background: #222; color: white; text-align: center; padding: 20px; margin-top: 40px;">
+  <p>&copy; 2026 Vendx Online Story. Todos los derechos reservados.</p>
+  <p>Síguenos en redes sociales</p>
+</footer>
